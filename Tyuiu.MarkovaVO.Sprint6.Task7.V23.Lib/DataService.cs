@@ -2,29 +2,35 @@
 
 namespace Tyuiu.MarkovaVO.Sprint6.Task7.V23.Lib
 {
-    public class DataService : ISprint6Task6V23
+    public class DataService : ISprint6Task7V23
     {
-        public string CollectTextFromFile(string path)
+        public int[,] GetMatrix(string path)
         {
-                string[] lines = File.ReadAllLines(path);
-                string result = "";
+            string[] lines = File.ReadAllLines(path);
+            int rows = lines.Length;
+            int cols = lines[0].Split(';').Length;
 
-                for (int i = 0; i < lines.Length; i++)
+            int[,] matrix = new int[rows, cols];
+
+            for (int i = 0; i < rows; i++)
+            {
+                string[] parts = lines[i].Split(';');
+                for (int j = 0; j < cols; j++)
                 {
-                    string[] parts = lines[i].Split(';');
-
-                    int lastIndex = parts.Length - 1;
-                    int val = Convert.ToInt32(parts[lastIndex]);
-
-                    if (val < 2)
-                    {
-                        parts[lastIndex] = "2";
-                    }
-
-                    result = result + string.Join(";", parts) + Environment.NewLine;
+                    matrix[i, j] = Convert.ToInt32(parts[j]);
                 }
+            }
 
-                return result;
+            for (int i = 0; i < rows; i++)
+            {
+                int lastCol = cols - 1;
+                if (matrix[i, lastCol] < 2)
+                {
+                    matrix[i, lastCol] = 2;
+                }
+            }
+
+            return matrix; throw new NotImplementedException();
         }
     }
 }
