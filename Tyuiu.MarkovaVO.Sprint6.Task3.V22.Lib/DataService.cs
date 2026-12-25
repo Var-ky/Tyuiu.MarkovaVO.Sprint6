@@ -13,7 +13,7 @@ namespace Tyuiu.MarkovaVO.Sprint6.Task3.V22.Lib
             {
                 for (int j = 0; j < columns; j++)
                 {
-                    if (matrix[i, j] % 2 == 0)
+                    if ((i==0)&&(matrix[i, j] % 2 == 0))
                     {
                         matrix[i, j]=0;
                     }
