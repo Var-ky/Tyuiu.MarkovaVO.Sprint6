@@ -1,6 +1,6 @@
-﻿namespace Tyuiu.MarkovaVO.Sprint6.Task5.V20
+﻿namespace Tyuiu.MarkovaVO.Sprint6.Task6.V11
 {
-    partial class Form1
+    partial class FormMain
     {
         /// <summary>
         ///  Required designer variable.
