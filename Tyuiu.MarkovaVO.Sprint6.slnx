@@ -4,4 +4,9 @@
     <Project Path="Tyuiu.MarkovaVO.Sprint6.Task0.V19.Test/Tyuiu.MarkovaVO.Sprint6.Task0.V19.Test.csproj" />
     <Project Path="Tyuiu.MarkovaVO.Sprint6.Task0.V19/Tyuiu.MarkovaVO.Sprint6.Task0.V19.csproj" />
   </Folder>
+  <Folder Name="/Task1/">
+    <Project Path="Tyuiu.MarkovaVO.Sprint6.Task1.V7.Lib/Tyuiu.MarkovaVO.Sprint6.Task1.V7.Lib.csproj" Id="cc61ac26-dd11-4725-a654-687493e5aade" />
+    <Project Path="Tyuiu.MarkovaVO.Sprint6.Task1.V7.Test/Tyuiu.MarkovaVO.Sprint6.Task1.V7.Test.csproj" Id="4e444146-123b-4d7f-9499-ab54fc59d2a7" />
+    <Project Path="Tyuiu.MarkovaVO.Sprint6.Task1.V7/Tyuiu.MarkovaVO.Sprint6.Task1.V7.csproj" Id="cba0f5b1-d5a8-4fdd-a5c5-8274c4a72b75" />
+  </Folder>
 </Solution>
